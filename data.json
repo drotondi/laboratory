@@ -1,0 +1,1956 @@
+{
+  "paciente": "Damián Rotondi",
+  "generado": "2026-06-02",
+  "n_estudios": 9,
+  "n_analitos": 49,
+  "rango_fechas": [
+    "2011-08-18",
+    "2026-03-27"
+  ],
+  "categorias": [
+    "Lípidos",
+    "Metabólico",
+    "Función renal",
+    "Hepatograma",
+    "Tiroides",
+    "Hemograma",
+    "Vitaminas",
+    "Hormonas",
+    "Inflamación",
+    "Ionograma"
+  ],
+  "labs": {
+    "2011-08-18": {
+      "laboratorio": "A+ Medicina Diagnóstica (Fleury, São Paulo)",
+      "medico": "Castagnoli Zilli"
+    },
+    "2014-07-29": {
+      "laboratorio": "Laboratorio de Medicina (Dr. Gutman)",
+      "medico": "CMB"
+    },
+    "2017-02-02": {
+      "laboratorio": "Rossi",
+      "medico": "Bustos Fernández"
+    },
+    "2019-02-08": {
+      "laboratorio": "Labmedicina",
+      "medico": "CMB"
+    },
+    "2021-07-13": {
+      "laboratorio": "Fundación Favaloro",
+      "medico": "Médico de Prevención CV"
+    },
+    "2023-09-15": {
+      "laboratorio": "Sanatorio de la Trinidad San Isidro",
+      "medico": "—"
+    },
+    "2025-08-27": {
+      "laboratorio": "Laboratorio Olivos",
+      "medico": "Corti José"
+    },
+    "2025-10-14": {
+      "laboratorio": "Laboratorio Olivos",
+      "medico": "García Juan"
+    },
+    "2026-03-27": {
+      "laboratorio": "Laboratorio Olivos",
+      "medico": "García Fabián"
+    }
+  },
+  "analitos": [
+    {
+      "id": "colesterol_total",
+      "nombre": "Colesterol Total",
+      "unidad": "mg/dl",
+      "categoria": "Lípidos",
+      "ref_min": null,
+      "ref_max": 200.0,
+      "orden": 1,
+      "serie": [
+        {
+          "fecha": "2011-08-18",
+          "valor": 179.0,
+          "estado": "OK",
+          "lab": "A+ Medicina Diagnóstica (Fleury, São Paulo)"
+        },
+        {
+          "fecha": "2014-07-29",
+          "valor": 201.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 204.0,
+          "estado": "ALTO",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 205.0,
+          "estado": "ALTO",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 225.0,
+          "estado": "ALTO",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 230.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 225.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 225.0,
+      "ultimo_estado": "ALTO",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": -5.0
+    },
+    {
+      "id": "ldl",
+      "nombre": "LDL Colesterol",
+      "unidad": "mg/dl",
+      "categoria": "Lípidos",
+      "ref_min": null,
+      "ref_max": 100.0,
+      "orden": 2,
+      "serie": [
+        {
+          "fecha": "2011-08-18",
+          "valor": 116.0,
+          "estado": "ALTO",
+          "lab": "A+ Medicina Diagnóstica (Fleury, São Paulo)"
+        },
+        {
+          "fecha": "2014-07-29",
+          "valor": 126.02,
+          "estado": "ALTO",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 147.0,
+          "estado": "ALTO",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 143.0,
+          "estado": "ALTO",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 155.0,
+          "estado": "ALTO",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 167.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 158.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 158.0,
+      "ultimo_estado": "ALTO",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": -9.0
+    },
+    {
+      "id": "hdl",
+      "nombre": "HDL Colesterol",
+      "unidad": "mg/dl",
+      "categoria": "Lípidos",
+      "ref_min": 40.0,
+      "ref_max": null,
+      "orden": 3,
+      "serie": [
+        {
+          "fecha": "2011-08-18",
+          "valor": 40.0,
+          "estado": "OK",
+          "lab": "A+ Medicina Diagnóstica (Fleury, São Paulo)"
+        },
+        {
+          "fecha": "2014-07-29",
+          "valor": 43.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 40.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 47.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 49.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 46.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 46.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 46.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": 0.0
+    },
+    {
+      "id": "trigliceridos",
+      "nombre": "Triglicéridos",
+      "unidad": "mg/dl",
+      "categoria": "Lípidos",
+      "ref_min": null,
+      "ref_max": 150.0,
+      "orden": 4,
+      "serie": [
+        {
+          "fecha": "2011-08-18",
+          "valor": 114.0,
+          "estado": "OK",
+          "lab": "A+ Medicina Diagnóstica (Fleury, São Paulo)"
+        },
+        {
+          "fecha": "2014-07-29",
+          "valor": 160.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 86.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 73.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 106.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 83.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 105.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 105.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": 22.0
+    },
+    {
+      "id": "colesterol_no_hdl",
+      "nombre": "Colesterol No HDL",
+      "unidad": "mg/dl",
+      "categoria": "Lípidos",
+      "ref_min": null,
+      "ref_max": 130.0,
+      "orden": 5,
+      "serie": [
+        {
+          "fecha": "2023-09-15",
+          "valor": 176.0,
+          "estado": "ALTO",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        }
+      ],
+      "ultimo_valor": 176.0,
+      "ultimo_estado": "ALTO",
+      "ultima_fecha": "2023-09-15",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "indice_col_hdl",
+      "nombre": "Índice Aterogénico (Col/HDL)",
+      "unidad": "ratio",
+      "categoria": "Lípidos",
+      "ref_min": null,
+      "ref_max": 5.0,
+      "orden": 6,
+      "serie": [
+        {
+          "fecha": "2023-09-15",
+          "valor": 4.6,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 5.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 4.89,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 4.89,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 3,
+      "delta": -0.11
+    },
+    {
+      "id": "apo_b",
+      "nombre": "Apolipoproteína B",
+      "unidad": "mg/dl",
+      "categoria": "Lípidos",
+      "ref_min": 49.0,
+      "ref_max": 173.0,
+      "orden": 7,
+      "serie": [
+        {
+          "fecha": "2025-10-14",
+          "valor": 102.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 118.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 118.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 2,
+      "delta": 16.0
+    },
+    {
+      "id": "lp_a",
+      "nombre": "Lipoproteína (a)",
+      "unidad": "mg/dl",
+      "categoria": "Lípidos",
+      "ref_min": null,
+      "ref_max": 30.0,
+      "orden": 8,
+      "serie": [
+        {
+          "fecha": "2026-03-27",
+          "valor": 4.7,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 4.7,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "glucemia",
+      "nombre": "Glucemia (ayunas)",
+      "unidad": "mg/dl",
+      "categoria": "Metabólico",
+      "ref_min": 70.0,
+      "ref_max": 100.0,
+      "orden": 10,
+      "serie": [
+        {
+          "fecha": "2011-08-18",
+          "valor": 88.0,
+          "estado": "OK",
+          "lab": "A+ Medicina Diagnóstica (Fleury, São Paulo)"
+        },
+        {
+          "fecha": "2014-07-29",
+          "valor": 88.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 90.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 92.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 101.0,
+          "estado": "ALTO",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 75.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 85.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 85.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": 10.0
+    },
+    {
+      "id": "hba1c",
+      "nombre": "Hemoglobina Glicosilada (HbA1c)",
+      "unidad": "%",
+      "categoria": "Metabólico",
+      "ref_min": null,
+      "ref_max": 5.7,
+      "orden": 11,
+      "serie": [
+        {
+          "fecha": "2023-09-15",
+          "valor": 5.4,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        }
+      ],
+      "ultimo_valor": 5.4,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2023-09-15",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "insulina",
+      "nombre": "Insulina basal",
+      "unidad": "uUI/ml",
+      "categoria": "Metabólico",
+      "ref_min": 3.0,
+      "ref_max": 25.0,
+      "orden": 12,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 4.1,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 4.1,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "creatinina",
+      "nombre": "Creatinina",
+      "unidad": "mg/dl",
+      "categoria": "Función renal",
+      "ref_min": 0.7,
+      "ref_max": 1.2,
+      "orden": 20,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 1.1,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 1.11,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 1.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 1.02,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 1.15,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 1.33,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 1.33,
+      "ultimo_estado": "ALTO",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 6,
+      "delta": 0.18
+    },
+    {
+      "id": "uremia",
+      "nombre": "Uremia",
+      "unidad": "mg/dl",
+      "categoria": "Función renal",
+      "ref_min": null,
+      "ref_max": 50.0,
+      "orden": 21,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 34.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 34.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 32.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 34.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 36.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 36.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 5,
+      "delta": 2.0
+    },
+    {
+      "id": "acido_urico",
+      "nombre": "Ácido Úrico",
+      "unidad": "mg/dl",
+      "categoria": "Función renal",
+      "ref_min": 3.4,
+      "ref_max": 7.0,
+      "orden": 22,
+      "serie": [
+        {
+          "fecha": "2011-08-18",
+          "valor": 5.4,
+          "estado": "OK",
+          "lab": "A+ Medicina Diagnóstica (Fleury, São Paulo)"
+        },
+        {
+          "fecha": "2014-07-29",
+          "valor": 5.3,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 5.5,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 6.2,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 5.9,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        }
+      ],
+      "ultimo_valor": 5.9,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2023-09-15",
+      "n_mediciones": 5,
+      "delta": -0.3
+    },
+    {
+      "id": "got",
+      "nombre": "TGO (AST)",
+      "unidad": "UI/l",
+      "categoria": "Hepatograma",
+      "ref_min": null,
+      "ref_max": 40.0,
+      "orden": 30,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 33.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 16.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 25.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 15.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 19.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 19.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 19.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 6,
+      "delta": 0.0
+    },
+    {
+      "id": "gpt",
+      "nombre": "TGP (ALT)",
+      "unidad": "UI/l",
+      "categoria": "Hepatograma",
+      "ref_min": null,
+      "ref_max": 40.0,
+      "orden": 31,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 25.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 13.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 19.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 14.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 25.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 18.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 18.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 6,
+      "delta": -7.0
+    },
+    {
+      "id": "fal",
+      "nombre": "Fosfatasa Alcalina",
+      "unidad": "UI/l",
+      "categoria": "Hepatograma",
+      "ref_min": 40.0,
+      "ref_max": 129.0,
+      "orden": 32,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 53.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 65.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 48.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 59.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 134.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 143.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 143.0,
+      "ultimo_estado": "ALTO",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 6,
+      "delta": 9.0
+    },
+    {
+      "id": "ggt",
+      "nombre": "Gamma GT",
+      "unidad": "UI/l",
+      "categoria": "Hepatograma",
+      "ref_min": null,
+      "ref_max": 61.0,
+      "orden": 33,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 26.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 18.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        }
+      ],
+      "ultimo_valor": 18.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2019-02-08",
+      "n_mediciones": 2,
+      "delta": -8.0
+    },
+    {
+      "id": "bili_total",
+      "nombre": "Bilirrubina Total",
+      "unidad": "mg/dl",
+      "categoria": "Hepatograma",
+      "ref_min": null,
+      "ref_max": 1.2,
+      "orden": 34,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 0.68,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 0.86,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 0.8,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 0.8,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 1.1,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 0.92,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 0.92,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 6,
+      "delta": -0.18
+    },
+    {
+      "id": "proteinas_totales",
+      "nombre": "Proteínas Totales",
+      "unidad": "g/dl",
+      "categoria": "Hepatograma",
+      "ref_min": 6.4,
+      "ref_max": 8.3,
+      "orden": 35,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 6.8,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 7.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 6.9,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 7.16,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 6.83,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 6.88,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 6.88,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 6,
+      "delta": 0.05
+    },
+    {
+      "id": "tsh",
+      "nombre": "TSH (Tirotrofina)",
+      "unidad": "uUI/ml",
+      "categoria": "Tiroides",
+      "ref_min": 0.27,
+      "ref_max": 4.2,
+      "orden": 40,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 1.79,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 1.47,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 1.3,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 1.64,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 1.21,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 1.52,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 1.52,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 6,
+      "delta": 0.31
+    },
+    {
+      "id": "t4_libre",
+      "nombre": "T4 Libre",
+      "unidad": "ng/dl",
+      "categoria": "Tiroides",
+      "ref_min": 0.7,
+      "ref_max": 1.48,
+      "orden": 41,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 0.99,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 0.96,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 0.96,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 2,
+      "delta": -0.03
+    },
+    {
+      "id": "t3",
+      "nombre": "T3 (Triyodotironina)",
+      "unidad": "ng/ml",
+      "categoria": "Tiroides",
+      "ref_min": 0.8,
+      "ref_max": 2.0,
+      "orden": 42,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 0.98,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 1.01,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 0.94,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 0.94,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 3,
+      "delta": -0.07
+    },
+    {
+      "id": "anti_tpo",
+      "nombre": "Anticuerpos Anti-TPO",
+      "unidad": "UI/ml",
+      "categoria": "Tiroides",
+      "ref_min": null,
+      "ref_max": 34.0,
+      "orden": 43,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 5.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 9.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        }
+      ],
+      "ultimo_valor": 9.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2019-02-08",
+      "n_mediciones": 2,
+      "delta": 4.0
+    },
+    {
+      "id": "hematocrito",
+      "nombre": "Hematocrito",
+      "unidad": "%",
+      "categoria": "Hemograma",
+      "ref_min": 39.0,
+      "ref_max": 50.0,
+      "orden": 50,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 42.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2017-02-02",
+          "valor": 43.0,
+          "estado": "OK",
+          "lab": "Rossi"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 46.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 40.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 41.2,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 46.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 46.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 46.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": 0.0
+    },
+    {
+      "id": "hemoglobina",
+      "nombre": "Hemoglobina",
+      "unidad": "g/dl",
+      "categoria": "Hemograma",
+      "ref_min": 13.5,
+      "ref_max": 17.5,
+      "orden": 51,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 14.8,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2017-02-02",
+          "valor": 15.6,
+          "estado": "OK",
+          "lab": "Rossi"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 16.1,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 13.9,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 14.6,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 15.9,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 15.6,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 15.6,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": -0.3
+    },
+    {
+      "id": "eritrocitos",
+      "nombre": "Eritrocitos",
+      "unidad": "mill/mm3",
+      "categoria": "Hemograma",
+      "ref_min": 4.3,
+      "ref_max": 5.9,
+      "orden": 52,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 5.23,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2017-02-02",
+          "valor": 5.27,
+          "estado": "OK",
+          "lab": "Rossi"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 5.65,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 4.86,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 5.1,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 5.56,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 5.43,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 5.43,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": -0.13
+    },
+    {
+      "id": "leucocitos",
+      "nombre": "Leucocitos",
+      "unidad": "mil/mm3",
+      "categoria": "Hemograma",
+      "ref_min": 4.5,
+      "ref_max": 11.0,
+      "orden": 53,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 7.65,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2017-02-02",
+          "valor": 7.8,
+          "estado": "OK",
+          "lab": "Rossi"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 7.87,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 7.3,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 7.3,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 6.7,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 8.1,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 8.1,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": 1.4
+    },
+    {
+      "id": "plaquetas",
+      "nombre": "Plaquetas",
+      "unidad": "mil/mm3",
+      "categoria": "Hemograma",
+      "ref_min": 150.0,
+      "ref_max": 400.0,
+      "orden": 54,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 157.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2017-02-02",
+          "valor": 159.0,
+          "estado": "OK",
+          "lab": "Rossi"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 182.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 165.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 199.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 199.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 5,
+      "delta": 34.0
+    },
+    {
+      "id": "vcm",
+      "nombre": "VCM",
+      "unidad": "fl",
+      "categoria": "Hemograma",
+      "ref_min": 80.0,
+      "ref_max": 100.0,
+      "orden": 55,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 81.8,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2017-02-02",
+          "valor": 82.4,
+          "estado": "OK",
+          "lab": "Rossi"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 81.9,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2021-07-13",
+          "valor": 82.0,
+          "estado": "OK",
+          "lab": "Fundación Favaloro"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 80.8,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 82.73,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 84.71,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 84.71,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 7,
+      "delta": 1.98
+    },
+    {
+      "id": "eritrosedimentacion",
+      "nombre": "Eritrosedimentación (VSG)",
+      "unidad": "mm",
+      "categoria": "Hemograma",
+      "ref_min": null,
+      "ref_max": 15.0,
+      "orden": 56,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 4.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 2.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 2.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 2.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 2.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 4,
+      "delta": 0.0
+    },
+    {
+      "id": "vit_d",
+      "nombre": "Vitamina D (25-OH)",
+      "unidad": "ng/ml",
+      "categoria": "Vitaminas",
+      "ref_min": 30.0,
+      "ref_max": null,
+      "orden": 60,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 35.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 47.5,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 47.5,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 2,
+      "delta": 12.5
+    },
+    {
+      "id": "vit_b12",
+      "nombre": "Vitamina B12",
+      "unidad": "pg/ml",
+      "categoria": "Vitaminas",
+      "ref_min": 197.0,
+      "ref_max": 771.0,
+      "orden": 61,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 721.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 593.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 593.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 2,
+      "delta": -128.0
+    },
+    {
+      "id": "acido_folico",
+      "nombre": "Ácido Fólico",
+      "unidad": "ng/ml",
+      "categoria": "Vitaminas",
+      "ref_min": 3.89,
+      "ref_max": 26.8,
+      "orden": 62,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 4.8,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 4.8,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "ferritina",
+      "nombre": "Ferritina",
+      "unidad": "ng/ml",
+      "categoria": "Vitaminas",
+      "ref_min": 30.0,
+      "ref_max": 400.0,
+      "orden": 63,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 261.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 206.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 206.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 2,
+      "delta": -55.0
+    },
+    {
+      "id": "ferremia",
+      "nombre": "Ferremia",
+      "unidad": "ug/dl",
+      "categoria": "Vitaminas",
+      "ref_min": 60.0,
+      "ref_max": 160.0,
+      "orden": 64,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 145.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 145.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "zinc",
+      "nombre": "Zinc",
+      "unidad": "ug/dl",
+      "categoria": "Vitaminas",
+      "ref_min": 70.0,
+      "ref_max": 120.0,
+      "orden": 65,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 100.77,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 100.77,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "vit_a",
+      "nombre": "Vitamina A (Retinol)",
+      "unidad": "mg/L",
+      "categoria": "Vitaminas",
+      "ref_min": 0.33,
+      "ref_max": 0.78,
+      "orden": 66,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 0.64,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 0.64,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "testosterona",
+      "nombre": "Testosterona Total",
+      "unidad": "ng/dl",
+      "categoria": "Hormonas",
+      "ref_min": 240.0,
+      "ref_max": 871.0,
+      "orden": 70,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 989.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 989.0,
+      "ultimo_estado": "ALTO",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "testosterona_libre",
+      "nombre": "Testosterona Libre",
+      "unidad": "pg/ml",
+      "categoria": "Hormonas",
+      "ref_min": 57.1,
+      "ref_max": 178.5,
+      "orden": 71,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 175.55,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 175.55,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "cortisol",
+      "nombre": "Cortisol matinal",
+      "unidad": "ug/dl",
+      "categoria": "Hormonas",
+      "ref_min": 4.86,
+      "ref_max": 19.5,
+      "orden": 72,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 9.4,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 9.4,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "dheas",
+      "nombre": "DHEA-S",
+      "unidad": "ug/dl",
+      "categoria": "Hormonas",
+      "ref_min": 139.7,
+      "ref_max": 484.4,
+      "orden": 73,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 151.3,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 151.3,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "psa",
+      "nombre": "PSA",
+      "unidad": "ng/ml",
+      "categoria": "Hormonas",
+      "ref_min": null,
+      "ref_max": 4.0,
+      "orden": 74,
+      "serie": [
+        {
+          "fecha": "2025-08-27",
+          "valor": 0.45,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 0.53,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 0.53,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 2,
+      "delta": 0.08
+    },
+    {
+      "id": "pcr",
+      "nombre": "Proteína C Reactiva",
+      "unidad": "mg/l",
+      "categoria": "Inflamación",
+      "ref_min": null,
+      "ref_max": 5.0,
+      "orden": 80,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 0.6,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 0.7,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 4.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 8.0,
+          "estado": "ALTO",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 8.0,
+      "ultimo_estado": "ALTO",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 4,
+      "delta": 4.0
+    },
+    {
+      "id": "homocisteina",
+      "nombre": "Homocisteína",
+      "unidad": "umol/L",
+      "categoria": "Inflamación",
+      "ref_min": 5.46,
+      "ref_max": 16.2,
+      "orden": 81,
+      "serie": [
+        {
+          "fecha": "2025-10-14",
+          "valor": 11.8,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 11.8,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-10-14",
+      "n_mediciones": 1,
+      "delta": null
+    },
+    {
+      "id": "sodio",
+      "nombre": "Sodio",
+      "unidad": "mEq/l",
+      "categoria": "Ionograma",
+      "ref_min": 136.0,
+      "ref_max": 145.0,
+      "orden": 90,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 143.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 142.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 136.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 141.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 141.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 4,
+      "delta": 5.0
+    },
+    {
+      "id": "potasio",
+      "nombre": "Potasio",
+      "unidad": "mEq/l",
+      "categoria": "Ionograma",
+      "ref_min": 3.3,
+      "ref_max": 5.1,
+      "orden": 91,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 4.3,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 5.2,
+          "estado": "ALTO",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 4.5,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 4.35,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 4.35,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 4,
+      "delta": -0.15
+    },
+    {
+      "id": "cloro",
+      "nombre": "Cloro",
+      "unidad": "mEq/l",
+      "categoria": "Ionograma",
+      "ref_min": 98.0,
+      "ref_max": 106.0,
+      "orden": 92,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 104.0,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 103.0,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2023-09-15",
+          "valor": 99.0,
+          "estado": "OK",
+          "lab": "Sanatorio de la Trinidad San Isidro"
+        },
+        {
+          "fecha": "2025-08-27",
+          "valor": 102.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 102.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2025-08-27",
+      "n_mediciones": 4,
+      "delta": 3.0
+    },
+    {
+      "id": "calcio",
+      "nombre": "Calcio",
+      "unidad": "mg/dl",
+      "categoria": "Ionograma",
+      "ref_min": 8.6,
+      "ref_max": 10.2,
+      "orden": 93,
+      "serie": [
+        {
+          "fecha": "2014-07-29",
+          "valor": 9.1,
+          "estado": "OK",
+          "lab": "Laboratorio de Medicina (Dr. Gutman)"
+        },
+        {
+          "fecha": "2019-02-08",
+          "valor": 9.7,
+          "estado": "OK",
+          "lab": "Labmedicina"
+        },
+        {
+          "fecha": "2026-03-27",
+          "valor": 9.0,
+          "estado": "OK",
+          "lab": "Laboratorio Olivos"
+        }
+      ],
+      "ultimo_valor": 9.0,
+      "ultimo_estado": "OK",
+      "ultima_fecha": "2026-03-27",
+      "n_mediciones": 3,
+      "delta": -0.7
+    }
+  ]
+}

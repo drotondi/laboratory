@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salud · Damián Rotondi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fafaf8; --panel:#ffffff; --ink:#1a1d1a; --muted:#8a8f88;
+  --line:#ecebe6; --line2:#f4f3ef;
+  --ok:#5b9279; --ok-bg:#eef4f0;
+  --alto:#c8704f; --alto-bg:#fbf0ea;
+  --bajo:#5a7d9a; --bajo-bg:#eef2f6;
+  --accent:#2f4538; --accent-soft:#dde6df;
+  --shadow:0 1px 2px rgba(20,30,20,.04),0 4px 16px rgba(20,30,20,.04);
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter Tight',sans-serif;background:var(--bg);color:var(--ink);
+  -webkit-font-smoothing:antialiased;line-height:1.45;
+}
+.app{display:grid;grid-template-columns:264px 1fr;min-height:100vh}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar{
+  background:var(--panel);border-right:1px solid var(--line);
+  padding:28px 18px;position:sticky;top:0;height:100vh;overflow-y:auto;
+  display:flex;flex-direction:column;
+}
+.brand{padding:0 10px 22px;border-bottom:1px solid var(--line2);margin-bottom:14px}
+.brand h1{
+  font-family:'Fraunces',serif;font-weight:500;font-size:21px;letter-spacing:-.01em;
+  line-height:1.1;
+}
+.brand .sub{font-size:12.5px;color:var(--muted);margin-top:4px}
+.nav{display:flex;flex-direction:column;gap:1px;flex:1}
+.nav-item{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:9px 12px;border-radius:11px;cursor:pointer;border:none;background:none;
+  font:inherit;font-size:14px;color:var(--ink);width:100%;text-align:left;
+  transition:background .15s ease;
+}
+.nav-item:hover{background:var(--line2)}
+.nav-item.active{background:var(--accent-soft);font-weight:600;color:var(--accent)}
+.nav-item .badge{
+  font-size:11px;color:var(--muted);background:var(--line2);
+  border-radius:20px;padding:1px 8px;min-width:22px;text-align:center;
+}
+.nav-item.active .badge{background:#fff;color:var(--accent)}
+.nav-item .badge.alert{background:var(--alto-bg);color:var(--alto)}
+.foot{font-size:11px;color:var(--muted);padding:14px 12px 0;border-top:1px solid var(--line2);margin-top:14px;line-height:1.5}
+
+/* ---------- MAIN ---------- */
+.main{padding:36px 44px 80px;max-width:1180px}
+.head{margin-bottom:30px}
+.head .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.head h2{font-family:'Fraunces',serif;font-weight:500;font-size:34px;letter-spacing:-.02em;margin-top:6px}
+.head .meta{display:flex;gap:20px;margin-top:14px;flex-wrap:wrap}
+.stat{display:flex;flex-direction:column}
+.stat .n{font-size:22px;font-weight:600;font-family:'Fraunces',serif}
+.stat .l{font-size:12px;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+
+/* ---------- CARD ---------- */
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 20px 12px;box-shadow:var(--shadow);cursor:pointer;
+  transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s,border-color .18s;
+  opacity:0;animation:rise .5s cubic-bezier(.2,.7,.3,1) forwards;
+}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.card:hover{transform:translateY(-3px);box-shadow:0 6px 28px rgba(20,30,20,.09);border-color:var(--accent-soft)}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.card-name{font-size:14.5px;font-weight:600;letter-spacing:-.01em}
+.card-cat{font-size:11.5px;color:var(--muted);margin-top:1px}
+.pill{font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.pill.OK{background:var(--ok-bg);color:var(--ok)}
+.pill.ALTO{background:var(--alto-bg);color:var(--alto)}
+.pill.BAJO{background:var(--bajo-bg);color:var(--bajo)}
+.card-val{display:flex;align-items:baseline;gap:7px;margin:14px 0 2px}
+.card-val .v{font-family:'Fraunces',serif;font-size:33px;font-weight:500;letter-spacing:-.02em}
+.card-val .u{font-size:13px;color:var(--muted)}
+.card-val .d{font-size:12px;font-weight:600;margin-left:auto;display:flex;align-items:center;gap:3px}
+.d.up{color:var(--alto)}.d.down{color:var(--ok)}.d.flat{color:var(--muted)}
+.spark{margin-top:10px;height:46px;width:100%}
+.card-date{font-size:11px;color:var(--muted);margin:8px 0 4px}
+
+/* ---------- MODAL ---------- */
+.overlay{
+  position:fixed;inset:0;background:rgba(26,29,26,.32);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;z-index:50;padding:24px;
+  opacity:0;transition:opacity .2s;
+}
+.overlay.show{display:flex;opacity:1}
+.modal{
+  background:var(--panel);border-radius:24px;max-width:760px;width:100%;
+  max-height:88vh;overflow-y:auto;padding:30px 34px 34px;
+  box-shadow:0 24px 70px rgba(20,30,20,.22);
+  transform:scale(.97) translateY(8px);transition:transform .22s cubic-bezier(.2,.7,.3,1);
+}
+.overlay.show .modal{transform:none}
+.modal-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px}
+.modal-head h3{font-family:'Fraunces',serif;font-weight:500;font-size:26px;letter-spacing:-.02em}
+.modal-head .cat{font-size:12.5px;color:var(--muted);margin-top:2px}
+.close{background:var(--line2);border:none;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:17px;color:var(--ink);transition:background .15s;flex-shrink:0}
+.close:hover{background:var(--line)}
+.modal-current{display:flex;align-items:baseline;gap:10px;margin:14px 0 6px}
+.modal-current .v{font-family:'Fraunces',serif;font-size:42px;font-weight:500}
+.modal-current .u{font-size:15px;color:var(--muted)}
+.ref-line{font-size:13px;color:var(--muted);margin-bottom:20px}
+.ref-line b{color:var(--ink);font-weight:600}
+.chart-wrap{width:100%;height:280px;margin:6px 0 8px;position:relative}
+.tbl{width:100%;border-collapse:collapse;margin-top:18px;font-size:13px}
+.tbl th{text-align:left;color:var(--muted);font-weight:600;font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding:7px 10px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 10px;border-bottom:1px solid var(--line2)}
+.tbl tr:last-child td{border-bottom:none}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.dot.OK{background:var(--ok)}.dot.ALTO{background:var(--alto)}.dot.BAJO{background:var(--bajo)}
+.tbl .lab{color:var(--muted);font-size:12px}
+
+.empty{color:var(--muted);font-size:14px;padding:40px;text-align:center}
+.loading{padding:80px;text-align:center;color:var(--muted);font-size:15px;grid-column:1/-1}
+
+@media(max-width:820px){
+  .app{grid-template-columns:1fr}
+  .sidebar{position:static;height:auto;border-right:none;border-bottom:1px solid var(--line)}
+  .nav{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .nav-item{width:auto}
+  .main{padding:24px 18px 60px}
+  .foot{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <h1>Salud</h1>
+      <div class="sub">Damián Rotondi</div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="foot" id="foot"></div>
+  </aside>
+  <main class="main">
+    <div class="head">
+      <div class="eyebrow" id="eyebrow">Resumen</div>
+      <h2 id="title">Todos los marcadores</h2>
+      <div class="meta" id="meta"></div>
+    </div>
+    <div class="grid" id="grid"><div class="loading">Cargando datos…</div></div>
+  </main>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script>
+const C={ok:'#5b9279',alto:'#c8704f',bajo:'#5a7d9a',muted:'#8a8f88',line:'#ecebe6',accent:'#2f4538'};
+const stColor=s=>s==='ALTO'?C.alto:s==='BAJO'?C.bajo:C.ok;
+const fmtDate=d=>{const[y,m]=d.split('-');const ms=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];return ms[+m-1]+" '"+y.slice(2)};
+const fmtDateLong=d=>{const[y,m,dd]=d.split('-');const ms=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];return +dd+' '+ms[+m-1]+' '+y};
+
+let DATA=null, current='__all__';
+
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;init();})
+.catch(()=>{document.getElementById('grid').innerHTML='<div class="empty">No se pudo cargar <b>data.json</b>. Verificá que esté en la misma carpeta que este archivo.</div>';});
+
+function init(){
+  buildNav();
+  document.getElementById('foot').innerHTML=
+    `${DATA.n_estudios} estudios · ${DATA.n_analitos} marcadores<br>${fmtDateLong(DATA.rango_fechas[0])} — ${fmtDateLong(DATA.rango_fechas[1])}<br><br>Datos orientativos. No reemplazan consulta médica.`;
+  render();
+}
+
+function countAlerts(cat){
+  return DATA.analitos.filter(a=>(cat==='__all__'||a.categoria===cat)&&a.ultimo_estado!=='OK').length;
+}
+
+function buildNav(){
+  const nav=document.getElementById('nav');
+  const items=[['__all__','Resumen',DATA.n_analitos]];
+  DATA.categorias.forEach(c=>{
+    const n=DATA.analitos.filter(a=>a.categoria===c).length;
+    items.push([c,c,n]);
+  });
+  nav.innerHTML=items.map(([id,label,n])=>{
+    const al=countAlerts(id);
+    const badge=al>0?`<span class="badge alert">${al}!</span>`:`<span class="badge">${n}</span>`;
+    return `<button class="nav-item ${id===current?'active':''}" data-id="${id}">${label}${badge}</button>`;
+  }).join('');
+  nav.querySelectorAll('.nav-item').forEach(b=>b.onclick=()=>{current=b.dataset.id;buildNav();render();});
+}
+
+function render(){
+  const grid=document.getElementById('grid');
+  const list=current==='__all__'?DATA.analitos:DATA.analitos.filter(a=>a.categoria===current);
+  document.getElementById('eyebrow').textContent=current==='__all__'?'Resumen general':current;
+  document.getElementById('title').textContent=current==='__all__'?'Todos los marcadores':current;
+
+  const alerts=list.filter(a=>a.ultimo_estado!=='OK').length;
+  document.getElementById('meta').innerHTML=
+    `<div class="stat"><span class="n">${list.length}</span><span class="l">marcadores</span></div>`+
+    `<div class="stat"><span class="n" style="color:${alerts?C.alto:C.ok}">${alerts}</span><span class="l">fuera de rango</span></div>`;
+
+  if(!list.length){grid.innerHTML='<div class="empty">Sin datos en esta categoría.</div>';return;}
+  grid.innerHTML=list.map((a,i)=>card(a,i)).join('');
+  list.forEach((a,i)=>drawSpark('sp'+i,a));
+  grid.querySelectorAll('.card').forEach((c,i)=>c.onclick=()=>openModal(list[i]));
+}
+
+function card(a,i){
+  const d=a.delta;
+  let darrow='',dcls='flat',dtxt='—';
+  if(d!==null && d!==0){const up=d>0;dcls=up?'up':'down';darrow=up?'↑':'↓';dtxt=darrow+' '+Math.abs(d);}
+  else if(d===0){dtxt='= 0';}
+  return `<div class="card" style="animation-delay:${i*28}ms">
+    <div class="card-top">
+      <div><div class="card-name">${a.nombre}</div><div class="card-cat">${a.categoria}</div></div>
+      <span class="pill ${a.ultimo_estado}">${a.ultimo_estado==='OK'?'En rango':a.ultimo_estado}</span>
+    </div>
+    <div class="card-val">
+      <span class="v">${a.ultimo_valor}</span><span class="u">${a.unidad}</span>
+      <span class="d ${dcls}">${a.n_mediciones>1?dtxt:''}</span>
+    </div>
+    <canvas class="spark" id="sp${i}"></canvas>
+    <div class="card-date">Último: ${fmtDateLong(a.ultima_fecha)} · ${a.n_mediciones} ${a.n_mediciones===1?'medición':'mediciones'}</div>
+  </div>`;
+}
+
+function drawSpark(id,a){
+  const cv=document.getElementById(id);if(!cv)return;
+  const dpr=window.devicePixelRatio||1;
+  const w=cv.clientWidth,h=cv.clientHeight;
+  cv.width=w*dpr;cv.height=h*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);
+  const pts=a.serie;if(pts.length<2){
+    x.fillStyle=C.muted;x.font='12px Inter Tight';x.fillText('Una sola medición',6,h/2+4);return;
+  }
+  const vals=pts.map(p=>p.valor);
+  const refs=[a.ref_min,a.ref_max].filter(v=>v!=null);
+  let lo=Math.min(...vals,...refs),hi=Math.max(...vals,...refs);
+  const pad=(hi-lo)*0.18||1;lo-=pad;hi+=pad;
+  const px=i=>6+(i/(pts.length-1))*(w-12);
+  const py=v=>h-4-((v-lo)/(hi-lo))*(h-8);
+  // banda de referencia
+  if(a.ref_min!=null||a.ref_max!=null){
+    const top=a.ref_max!=null?py(a.ref_max):2;
+    const bot=a.ref_min!=null?py(a.ref_min):h-2;
+    x.fillStyle=C.ok+'14';x.fillRect(6,Math.min(top,bot),w-12,Math.abs(bot-top));
+  }
+  // línea
+  x.beginPath();pts.forEach((p,i)=>{const X=px(i),Y=py(p.valor);i?x.lineTo(X,Y):x.moveTo(X,Y);});
+  x.strokeStyle=C.accent;x.lineWidth=1.8;x.lineJoin='round';x.stroke();
+  // puntos
+  pts.forEach((p,i)=>{x.beginPath();x.arc(px(i),py(p.valor),i===pts.length-1?3.4:2.2,0,7);
+    x.fillStyle=i===pts.length-1?stColor(p.estado):C.accent;x.fill();
+    if(i===pts.length-1){x.strokeStyle='#fff';x.lineWidth=1.5;x.stroke();}});
+}
+
+function openModal(a){
+  const ov=document.getElementById('overlay'),md=document.getElementById('modal');
+  let ref='Sin rango de referencia definido';
+  if(a.ref_min!=null&&a.ref_max!=null)ref=`Rango de referencia: <b>${a.ref_min} – ${a.ref_max} ${a.unidad}</b>`;
+  else if(a.ref_max!=null)ref=`Objetivo: <b>≤ ${a.ref_max} ${a.unidad}</b>`;
+  else if(a.ref_min!=null)ref=`Objetivo: <b>≥ ${a.ref_min} ${a.unidad}</b>`;
+  const rows=[...a.serie].reverse().map(p=>
+    `<tr><td><span class="dot ${p.estado}"></span>${fmtDateLong(p.fecha)}</td>
+     <td><b>${p.valor}</b> <span style="color:${C.muted}">${a.unidad}</span></td>
+     <td style="color:${stColor(p.estado)};font-weight:600;font-size:12px">${p.estado==='OK'?'En rango':p.estado}</td>
+     <td class="lab">${p.lab||''}</td></tr>`).join('');
+  md.innerHTML=`
+    <div class="modal-head">
+      <div><h3>${a.nombre}</h3><div class="cat">${a.categoria}</div></div>
+      <button class="close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-current"><span class="v" style="color:${stColor(a.ultimo_estado)}">${a.ultimo_valor}</span><span class="u">${a.unidad}</span>
+      <span class="pill ${a.ultimo_estado}" style="margin-left:4px">${a.ultimo_estado==='OK'?'En rango':a.ultimo_estado}</span></div>
+    <div class="ref-line">${ref}</div>
+    <div class="chart-wrap"><canvas id="bigchart"></canvas></div>
+    <table class="tbl"><thead><tr><th>Fecha</th><th>Valor</th><th>Estado</th><th>Laboratorio</th></tr></thead><tbody>${rows}</tbody></table>`;
+  ov.classList.add('show');
+  setTimeout(()=>drawBig(a),30);
+}
+function closeModal(){document.getElementById('overlay').classList.remove('show');}
+document.getElementById('overlay').onclick=e=>{if(e.target.id==='overlay')closeModal();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+function drawBig(a){
+  const cv=document.getElementById('bigchart');if(!cv)return;
+  const dpr=window.devicePixelRatio||1;
+  const w=cv.clientWidth,h=cv.clientHeight;
+  cv.width=w*dpr;cv.height=h*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);
+  const pts=a.serie;
+  const mL=44,mR=14,mT=16,mB=30;
+  const vals=pts.map(p=>p.valor);
+  const refs=[a.ref_min,a.ref_max].filter(v=>v!=null);
+  let lo=Math.min(...vals,...refs),hi=Math.max(...vals,...refs);
+  const pad=(hi-lo)*0.15||1;lo-=pad;hi+=pad;
+  const px=i=>mL+(pts.length<2?0.5:(i/(pts.length-1)))*(w-mL-mR);
+  const py=v=>mT+(1-(v-lo)/(hi-lo))*(h-mT-mB);
+  // grid horizontal + labels
+  x.font='11px Inter Tight';x.fillStyle=C.muted;x.textAlign='right';
+  for(let g=0;g<=4;g++){const v=lo+(hi-lo)*g/4;const Y=py(v);
+    x.strokeStyle=C.line;x.lineWidth=1;x.beginPath();x.moveTo(mL,Y);x.lineTo(w-mR,Y);x.stroke();
+    x.fillText(v.toFixed(v<10?1:0),mL-8,Y+3.5);}
+  // banda referencia
+  if(a.ref_min!=null||a.ref_max!=null){
+    const top=a.ref_max!=null?py(a.ref_max):mT;
+    const bot=a.ref_min!=null?py(a.ref_min):h-mB;
+    x.fillStyle=C.ok+'18';x.fillRect(mL,Math.min(top,bot),w-mL-mR,Math.abs(bot-top));
+    x.strokeStyle=C.ok+'55';x.setLineDash([4,4]);x.lineWidth=1;
+    if(a.ref_max!=null){x.beginPath();x.moveTo(mL,py(a.ref_max));x.lineTo(w-mR,py(a.ref_max));x.stroke();}
+    if(a.ref_min!=null){x.beginPath();x.moveTo(mL,py(a.ref_min));x.lineTo(w-mR,py(a.ref_min));x.stroke();}
+    x.setLineDash([]);
+  }
+  // área bajo línea
+  if(pts.length>1){
+    const grd=x.createLinearGradient(0,mT,0,h-mB);
+    grd.addColorStop(0,C.accent+'22');grd.addColorStop(1,C.accent+'02');
+    x.beginPath();x.moveTo(px(0),py(pts[0].valor));
+    pts.forEach((p,i)=>x.lineTo(px(i),py(p.valor)));
+    x.lineTo(px(pts.length-1),h-mB);x.lineTo(px(0),h-mB);x.closePath();
+    x.fillStyle=grd;x.fill();
+    // línea
+    x.beginPath();pts.forEach((p,i)=>{const X=px(i),Y=py(p.valor);i?x.lineTo(X,Y):x.moveTo(X,Y);});
+    x.strokeStyle=C.accent;x.lineWidth=2.2;x.lineJoin='round';x.stroke();
+  }
+  // puntos + labels x
+  x.textAlign='center';
+  pts.forEach((p,i)=>{
+    const X=px(i),Y=py(p.valor);
+    x.beginPath();x.arc(X,Y,i===pts.length-1?5:3.8,0,7);
+    x.fillStyle=stColor(p.estado);x.fill();
+    x.strokeStyle='#fff';x.lineWidth=2;x.stroke();
+    x.fillStyle=C.muted;x.font='10.5px Inter Tight';
+    if(pts.length<=8||i%2===0||i===pts.length-1)x.fillText(fmtDate(p.fecha),X,h-10);
+  });
+}
+window.addEventListener('resize',()=>{if(DATA)render();});
+</script>
+</body>
+</html>
